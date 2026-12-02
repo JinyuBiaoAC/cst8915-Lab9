@@ -23,7 +23,7 @@ The original AKS Deploy job was intentionally skipped because the deployment sta
 
 <img width="682" height="131" alt="Screenshot 2026-12-02 154329" src="https://github.com/user-attachments/assets/c5c2ccc1-68c4-49ec-9f57-ab09a966183c" />
 
-# Links for 6 services forks
+# Links to the 6 services forks
 
 https://github.com/JinyuBiaoAC/store-front-L8
 
